@@ -1,1 +1,144 @@
-https://github.com/marina-design-studio/mokka-house-menu
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>MOKKA HOUSE | Coffee & Bakery</title>
+<style>
+*{box-sizing:border-box}
+html{scroll-behavior:smooth}
+body{margin:0;background:#faf6ef;color:#49382e;font-family:Arial,sans-serif}
+header{background:#49382e;color:#fff8ef;text-align:center;padding:27px 15px}
+.logo{font-family:Georgia,serif;font-size:35px;letter-spacing:4px;margin:0}
+.tag{font-size:10px;letter-spacing:3px;margin-top:9px;color:#e6c9a7}
+.hero{max-width:1050px;margin:25px auto;padding:0 18px}
+.hero img{width:100%;height:340px;object-fit:cover;border-radius:22px}
+.welcome{text-align:center;padding:15px}
+.welcome h2{font-family:Georgia,serif;font-size:29px;margin-bottom:8px}
+.welcome p{color:#89796b;font-size:14px}
+nav{position:sticky;top:0;z-index:5;background:#faf6ef;padding:13px 8px;display:flex;justify-content:center;gap:9px;flex-wrap:wrap;border-bottom:1px solid #eee4d7}
+nav a{background:#eee3d5;color:#513c2e;text-decoration:none;padding:11px 17px;border-radius:25px;font-size:13px}
+nav a:hover{background:#49382e;color:white}
+section{max-width:1050px;margin:35px auto;padding:0 18px}
+.section-title{font-family:Georgia,serif;font-size:27px;margin-bottom:20px}
+.cards{display:grid;grid-template-columns:repeat(auto-fit,minmax(215px,1fr));gap:20px}
+.card{background:white;border-radius:17px;overflow:hidden;box-shadow:0 5px 20px #49382e12}
+.card img{width:100%;height:175px;object-fit:cover;display:block}
+.info{padding:15px}
+.info h3{font-family:Georgia,serif;font-size:18px;margin:0 0 7px}
+.info p{font-size:13px;color:#8b7b6e;min-height:32px;line-height:1.5;margin:0 0 12px}
+.bottom{display:flex;justify-content:space-between;align-items:center}
+.price{font-weight:bold;color:#77533c}
+.order{display:inline-block;background:#49382e;color:white;text-decoration:none;padding:9px 13px;border-radius:20px;font-size:12px}
+footer{margin-top:50px;background:#49382e;color:#fff8ef;text-align:center;padding:35px 15px}
+footer p{font-size:12px;color:#dfc8ae}
+@media(max-width:600px){
+.logo{font-size:29px}
+.hero img{height:230px}
+.cards{grid-template-columns:repeat(2,minmax(0,1fr));gap:12px}
+.card img{height:125px}
+.info{padding:11px}
+.info h3{font-size:15px}
+.info p{font-size:11px}
+.price{font-size:13px}
+.order{padding:8px 10px;font-size:10px}
+.section-title{font-size:23px}
+}
+</style>
+</head>
+<body>
+<header>
+<h1 class="logo">MOKKA HOUSE</h1>
+<div class="tag">COFFEE • BREAKFAST • BAKERY</div>
+</header>
+
+<div class="hero">
+<img src="https://images.unsplash.com/photo-1445116572660-236099ec97a0?w=1200" alt="Интерьер кофейни">
+<div class="welcome">
+<h2>Добро пожаловать!</h2>
+<p>Тёплый кофе, свежая выпечка и приятные моменты.</p>
+</div>
+</div>
+
+<nav>
+<a href="#coffee">☕ Кофе</a>
+<a href="#breakfast">🍳 Завтраки</a>
+<a href="#bakery">🥐 Выпечка</a>
+<a href="#dessert">🍰 Десерты</a>
+</nav>
+
+<section id="coffee">
+<h2 class="section-title">☕ Кофейная карта</h2>
+<div class="cards">
+<div class="card">
+<img src="https://images.unsplash.com/photo-1510707577719-ae7c14805e3a?w=600" alt="Капучино">
+<div class="info"><h3>Капучино</h3><p>Эспрессо и нежная молочная пена</p><div class="bottom"><span class="price">1 400 ₸</span><span class="order">Выбрать</span></div></div>
+</div>
+<div class="card">
+<img src="https://images.unsplash.com/photo-1461023058943-07fcbe16d735?w=600" alt="Латте">
+<div class="info"><h3>Латте</h3><p>Мягкий кофе с молоком</p><div class="bottom"><span class="price">1 500 ₸</span><span class="order">Выбрать</span></div></div>
+</div>
+<div class="card">
+<img src="https://images.unsplash.com/photo-1514432324607-a09d9b4aefdd?w=600" alt="Американо">
+<div class="info"><h3>Американо</h3><p>Классический насыщенный кофе</p><div class="bottom"><span class="price">1 000 ₸</span><span class="order">Выбрать</span></div></div>
+</div>
+<div class="card">
+<img src="https://images.unsplash.com/photo-1517701604599-bb29b565090c?w=600" alt="Эспрессо">
+<div class="info"><h3>Эспрессо</h3><p>Крепкий кофе с ярким вкусом</p><div class="bottom"><span class="price">900 ₸</span><span class="order">Выбрать</span></div></div>
+</div>
+</div>
+</section>
+
+<section id="breakfast">
+<h2 class="section-title">🍳 Завтраки</h2>
+<div class="cards">
+<div class="card">
+<img src="https://images.unsplash.com/photo-1525351484163-7529414344d8?w=600" alt="Завтрак">
+<div class="info"><h3>Английский завтрак</h3><p>Яйца, тосты и овощи</p><div class="bottom"><span class="price">3 200 ₸</span><span class="order">Выбрать</span></div></div>
+</div>
+<div class="card">
+<img src="https://images.unsplash.com/photo-1575853121743-60c24f0a7502?w=600" alt="Сырники">
+<div class="info"><h3>Сырники</h3><p>Со сметаной и ягодами</p><div class="bottom"><span class="price">2 200 ₸</span><span class="order">Выбрать</span></div></div>
+</div>
+<div class="card">
+<img src="https://images.unsplash.com/photo-1528207776546-365bb710ee93?w=600" alt="Блинчики">
+<div class="info"><h3>Блинчики</h3><p>Нежные домашние блинчики</p><div class="bottom"><span class="price">1 900 ₸</span><span class="order">Выбрать</span></div></div>
+</div>
+</div>
+</section>
+
+<section id="bakery">
+<h2 class="section-title">🥐 Свежая выпечка</h2>
+<div class="cards">
+<div class="card">
+<img src="https://images.unsplash.com/photo-1555507036-ab1f4038808a?w=600" alt="Круассан">
+<div class="info"><h3>Круассан</h3><p>Слоёный и сливочный</p><div class="bottom"><span class="price">1 200 ₸</span><span class="order">Выбрать</span></div></div>
+</div>
+<div class="card">
+<img src="https://images.unsplash.com/photo-1509365465985-25d11c17e812?w=600" alt="Выпечка">
+<div class="info"><h3>Булочка с корицей</h3><p>Ароматная свежая выпечка</p><div class="bottom"><span class="price">1 100 ₸</span><span class="order">Выбрать</span></div></div>
+</div>
+</div>
+</section>
+
+<section id="dessert">
+<h2 class="section-title">🍰 Десерты</h2>
+<div class="cards">
+<div class="card">
+<img src="https://images.unsplash.com/photo-1533134242443-d4fd215305ad?w=600" alt="Чизкейк">
+<div class="info"><h3>Чизкейк</h3><p>Нежный сливочный десерт</p><div class="bottom"><span class="price">1 800 ₸</span><span class="order">Выбрать</span></div></div>
+</div>
+<div class="card">
+<img src="https://images.unsplash.com/photo-1578985545062-69928b1d9587?w=600" alt="Торт">
+<div class="info"><h3>Шоколадный торт</h3><p>Насыщенный шоколадный вкус</p><div class="bottom"><span class="price">1 700 ₸</span><span class="order">Выбрать</span></div></div>
+</div>
+</div>
+</section>
+
+<footer>
+<h2 class="logo">MOKKA HOUSE</h2>
+<p>COFFEE • BREAKFAST • BAKERY</p>
+<p>Спасибо, что выбираете нас ♥</p>
+</footer>
+</body>
+</html>
